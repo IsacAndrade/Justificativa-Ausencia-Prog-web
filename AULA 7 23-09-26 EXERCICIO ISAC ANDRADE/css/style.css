@@ -1,0 +1,120 @@
+.card-produto {
+    border-color: #e6e6e6;
+}
+
+.card-produto .card-img-top {
+    width: 100%;
+    height: auto;
+}
+
+.btn.btn-ver-mais {
+    --bs-btn-color: #ffffff;
+    --bs-btn-bg: #111111;
+    --bs-btn-border-color: #111111;
+    --bs-btn-hover-color: #111111;
+    --bs-btn-hover-bg: #daff01;
+    --bs-btn-hover-border-color: #daff01;
+    --bs-btn-active-color: #111111;
+    --bs-btn-active-bg: #c6eb00;
+    --bs-btn-active-border-color: #c6eb00;
+    --bs-btn-border-radius: 50rem;
+    --bs-btn-font-size: 0.85rem;
+    --bs-btn-padding-y: 0.3rem;
+    --bs-btn-padding-x: 0.9rem;
+    background-color: #111111;
+    color: #ffffff;
+    border-color: #111111;
+    border-radius: 50rem;
+    font-size: 0.85rem;
+    padding: 0.3rem 0.9rem;
+}
+
+.btn.btn-ver-mais:hover,
+.btn.btn-ver-mais:focus {
+    background-color: #daff01;
+    color: #111111;
+    border-color: #daff01;
+}
+
+.icone-facilidade {
+    color: #daff01;
+    font-size: 2.6rem;
+    line-height: 1;
+}
+
+.titulo-facilidade {
+    color: #daff01;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin-bottom: 0.15rem;
+}
+
+.descricao-facilidade {
+    color: #ffffff;
+    font-size: 0.75rem;
+    line-height: 1.35;
+    margin-bottom: 0;
+}
+
+.footer-meteora {
+    background-color: #241433;
+    color: #ffffff;
+}
+
+.footer-logo {
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    margin-bottom: 0;
+}
+
+.footer-coluna {
+    color: #daff01;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.footer-nota {
+    color: rgba(255, 255, 255, 0.72);
+    font-size: 0.92rem;
+}
+
+.footer-meteora a {
+    color: rgba(255, 255, 255, 0.86);
+    text-decoration: none;
+}
+
+.footer-meteora li {
+    margin-bottom: 0.4rem;
+}
+
+.footer-meteora a:hover,
+.footer-meteora a:focus {
+    color: #daff01;
+}
+
+.footer-social {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 50%;
+    font-size: 1.05rem;
+}
+
+.footer-social:hover,
+.footer-social:focus {
+    background-color: #daff01;
+    border-color: #daff01;
+    color: #241433;
+}
+
+.footer-base {
+    background-color: #160c22;
+    color: rgba(255, 255, 255, 0.75);
+}
